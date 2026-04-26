@@ -1,4 +1,6 @@
 
+using SharedLibrary;
+
 namespace Weather
 {
     public class Program
@@ -27,6 +29,7 @@ namespace Weather
 
             app.UseAuthorization();
 
+            app.UseMiddleware<ResrictAccessMiddleware>();
 
             app.MapControllers();
 

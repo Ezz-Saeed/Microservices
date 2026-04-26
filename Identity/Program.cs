@@ -1,4 +1,6 @@
 
+using SharedLibrary;
+
 namespace Identity
 {
     public class Program
@@ -27,7 +29,7 @@ namespace Identity
 
             app.UseAuthorization();
 
-
+            app.UseMiddleware<ResrictAccessMiddleware>();
             app.MapControllers();
 
             app.Run();
