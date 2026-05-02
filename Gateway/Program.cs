@@ -2,6 +2,7 @@
 using Gateway.Middlewares;
 using Ocelot.DependencyInjection;
 using Ocelot.Middleware;
+using Ocelot.Cache.CacheManager;
 
 namespace Gateway
 {
@@ -16,7 +17,10 @@ namespace Gateway
             // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
             //builder.Services.AddEndpointsApiExplorer();
             builder.Configuration.AddJsonFile("ocelot.json");
-            builder.Services.AddOcelot();
+            builder.Services.AddOcelot().AddCacheManager(options =>
+            {
+                options.WithDictionaryHandle();
+            });
 
             builder.Services.AddCors(options =>
             {
