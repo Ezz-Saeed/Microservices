@@ -31,8 +31,9 @@ namespace Gateway
             app.UseCors();
             app.UseHttpsRedirection();
 
+            app.UseMiddleware<TokenCheckerMiddleware>();
             app.UseMiddleware<InterceptionMiddleware>();
-
+            
             app.UseAuthorization();
             app.UseOcelot().Wait();
 

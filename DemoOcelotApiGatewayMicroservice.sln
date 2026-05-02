@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.12.35728.132
+# Visual Studio Version 18
+VisualStudioVersion = 18.1.11312.151 d18.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Weather", "Weather\Weather.csproj", "{C90EF6BF-6380-4BF8-AAAC-065D33CC0054}"
 EndProject
@@ -10,6 +10,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gateway", "Gateway\Gateway.csproj", "{0D6B7712-8B16-4BAD-9617-94549AE04EE1}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SharedLibrary", "SharedLibrary\SharedLibrary.csproj", "{333DB1D7-9B67-445F-A481-D40B3CD5727D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthenticationApi", "AuthenticationApi\AuthenticationApi.csproj", "{4FA7DF12-1107-4AA0-9A89-5A0AC9EFA63B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,8 +35,15 @@ Global
 		{333DB1D7-9B67-445F-A481-D40B3CD5727D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{333DB1D7-9B67-445F-A481-D40B3CD5727D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{333DB1D7-9B67-445F-A481-D40B3CD5727D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4FA7DF12-1107-4AA0-9A89-5A0AC9EFA63B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FA7DF12-1107-4AA0-9A89-5A0AC9EFA63B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FA7DF12-1107-4AA0-9A89-5A0AC9EFA63B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FA7DF12-1107-4AA0-9A89-5A0AC9EFA63B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA8436EB-0563-40F7-8FB7-3BF6E2361773}
 	EndGlobalSection
 EndGlobal
