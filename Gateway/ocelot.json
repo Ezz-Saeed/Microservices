@@ -11,11 +11,11 @@
       ],
       "UpstreamPathTemplate": "/api/users",
       "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
-      "FileCasheOptions": {
+      "FileCacheOptions": {
         "TtlSeconds": 60,
         "Region": "default",
-        "Header": "OC-Cashe-CasheControl",
-        "EnableContentHashing":  false
+        "Header": "OC-Cached-Control",
+        "EnableContentHashing": false
       }
     },
     {
@@ -29,10 +29,10 @@
       ],
       "UpstreamPathTemplate": "/api/weatherforecast",
       "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
-      "FileCasheOptions": {
+      "FileCacheOptions": {
         "TtlSeconds": 60,
         "Region": "default",
-        "Header": "OC-Cashe-CasheControl",
+        "Header": "OC-Cached-Control",
         "EnableContentHashing": false
       }
     },
