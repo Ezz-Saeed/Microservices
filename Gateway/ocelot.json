@@ -7,6 +7,14 @@
         {
           "Host": "localhost",
           "Port": 7001
+        },
+		{
+          "Host": "localhost",
+          "Port": 7101
+        },
+		{
+          "Host": "localhost",
+          "Port": 7102
         }
       ],
       "UpstreamPathTemplate": "/api/users",
@@ -24,7 +32,10 @@
 		  "PeriodTimeSpan": 6,
 		  "Limit": 2
 		},
-		"Key": "userService"
+		"Key": "userService",
+		"LoadBalancerOptions": {
+		"Type": "LeastConnection"
+		}
     },
     {
       "DownstreamPathTemplate": "/api/weatherforecast",
