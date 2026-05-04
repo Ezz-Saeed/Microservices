@@ -16,7 +16,14 @@
         "Region": "default",
         "Header": "OC-Cached-Control",
         "EnableContentHashing": false
-      }
+      },
+	  "RateLimitOptions": {
+		  "ClientWhiteList": [],
+		  "EnableRateLimiting": true,
+		  "Period": "60s",
+		  "PeriodTimeSpan": 6,
+		  "Limit": 2
+		}
     },
     {
       "DownstreamPathTemplate": "/api/weatherforecast",
@@ -34,7 +41,14 @@
         "Region": "default",
         "Header": "OC-Cached-Control",
         "EnableContentHashing": false
-      }
+      },
+	  "RateLimitOptions": {
+		  "ClientWhiteList": [],
+		  "EnableRateLimiting": true,
+		  "Period": "60s",
+		  "PeriodTimeSpan": 6,
+		  "Limit": 2
+		}
     },
     {
       "DownstreamPathTemplate": "/api/accounts/{username}/{password}",
