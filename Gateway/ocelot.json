@@ -23,7 +23,8 @@
 		  "Period": "60s",
 		  "PeriodTimeSpan": 6,
 		  "Limit": 2
-		}
+		},
+		"Key": "userService"
     },
     {
       "DownstreamPathTemplate": "/api/weatherforecast",
@@ -48,7 +49,8 @@
 		  "Period": "60s",
 		  "PeriodTimeSpan": 6,
 		  "Limit": 2
-		}
+		},
+		"Key": "weatherforecastService"
     },
     {
       "DownstreamPathTemplate": "/api/accounts/{username}/{password}",
@@ -63,6 +65,15 @@
       "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ]
     }
   ],
+  "Aggregates": [
+  {
+    "RouteKeys": [
+      "userService",
+      "weatherforecastService"
+    ],
+    "UpstreamPathTemplate": "/api/aggregate"
+  }
+],
   "GlobalConfiguration": {
     "BaseUrl": "https://localhost:7000"
   }
